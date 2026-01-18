@@ -28,6 +28,7 @@ spring-cloud = "2025.0.0"
 spring-statemachine = "4.0.1"
 spring-cloud-ribbon = "2.2.10.RELEASE"
 spring-ai = "1.1.0"
+aspectj="1.9.25.1"
 
 # Log versions
 log4j = "2.25.3"
@@ -67,11 +68,6 @@ jakarta-servlet-api = "6.1.0"
 
 # Apache HttpComponents
 httpclient5 = "5.4.1"
-
-# Spring Framework additional
-spring-webmvc = "6.2.1"
-spring-jdbc = "6.2.1"
-spring-aspects = "6.2.1"
 
 # Netty versions
 netty-all = "4.1.115.Final"
@@ -177,8 +173,8 @@ spring-beans = { group = "org.springframework", name = "spring-beans", version.r
 spring-webmvc = { group = "org.springframework", name = "spring-webmvc", version.ref = "spring-framework" }
 spring-web = { group = "org.springframework", name = "spring-web", version.ref = "spring-framework" }
 spring-webflux = { group = "org.springframework", name = "spring-webflux", version.ref = "spring-framework" }
-spring-jdbc = { group = "org.springframework", name = "spring-jdbc", version.ref = "spring-jdbc" }
-spring-aspects = { group = "org.springframework", name = "spring-aspects", version.ref = "spring-aspects" }
+spring-jdbc = { group = "org.springframework", name = "spring-jdbc", version.ref = "spring-framework" }
+spring-aspects = { group = "org.springframework", name = "spring-aspects", version.ref = "spring-framework" }
 spring-test = { group = "org.springframework", name = "spring-test", version.ref = "spring-framework" }
 spring-tx = { group = "org.springframework", name = "spring-tx", version.ref = "spring-framework" }
 
@@ -320,8 +316,8 @@ jcl-over-slf4j = { group = "org.slf4j", name = "jcl-over-slf4j", version.ref = "
 junit4 = { group = "junit", name = "junit", version.ref = "junit4" }
 
 # AspectJ
-aspectjrt = { group = "org.aspectj", name = "aspectjrt", version.ref = "spring-aspects" }
-aspectjweaver = { group = "org.aspectj", name = "aspectjweaver", version.ref = "spring-aspects" }
+aspectjrt = { group = "org.aspectj", name = "aspectjrt", version.ref = "aspectj" }
+aspectjweaver = { group = "org.aspectj", name = "aspectjweaver", version.ref = "aspectj" }
 
 # Curator (Zookeeper)
 curator-framework = { group = "org.apache.curator", name = "curator-framework", version.ref = "curator" }
