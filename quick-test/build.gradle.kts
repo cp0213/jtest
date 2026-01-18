@@ -17,6 +17,4 @@ dependencies {
     
     // 业务依赖
     implementation(libs.logback.classic)
-    implementation(libs.spring.beans)
-    implementation(libs.spring.context)
 }
